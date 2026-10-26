@@ -1,11 +1,12 @@
 # bash_aliases
 
-Personal shell and tmux config.
+Personal shell, tmux, and Codex config.
 
 ## Files
 
 - `.bash_aliases`: bash aliases.
 - `.tmux.conf`: tmux settings and TPM plugins.
+- `.codex/config.toml`: Codex terminal bell notifications.
 
 ## Install
 
@@ -27,3 +28,12 @@ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
 Start tmux, then press `prefix` + `I` to install the plugins.
+
+## Codex notifications
+
+Merge the `[tui]` settings from `.codex/config.toml` into `~/.codex/config.toml`.
+If `[tui]` already exists, update its settings instead of adding a second section.
+
+Codex sends a terminal bell when a turn completes, approval is requested, or an
+async question arrives, even when the terminal is focused. With tmux bell
+monitoring enabled, the bell marks the window with `!`.

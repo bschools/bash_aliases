@@ -1,0 +1,4 @@
+[tui]
+notifications = ["agent-turn-complete", "approval-requested", "async-question"]
+notification_method = "bel"
+notification_condition = "always"
